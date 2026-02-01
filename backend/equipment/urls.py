@@ -5,3 +5,4 @@ urlpatterns = [
     path('upload/', upload_csv),
     path('report/', generate_pdf),
 ]
+
